@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The official portfolio of MHMD ESAM. A next-level, neon-powered, jaw-dropping experience.">
+  <title>MHMD ESAM — Official Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * { 
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #000;
+      color: #f0f0f0;
+      overflow-x: hidden;
+    }
+
+    :root {
+      --gradient: linear-gradient(270deg, #ff00ff, #00ffff, #ff0066, #00ffea);
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    #intro {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      flex-direction: column;
+      background: #000;
+      text-align: center;
+      padding: 20px;
+    }
+
+    #intro h1 {
+      font-size: 5rem;
+      background: var(--gradient);
+      background-size: 600% 600%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 6s ease infinite, fadeInUp 2s ease forwards;
+      letter-spacing: 2px;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    #intro p {
+      font-size: 1.4rem;
+      color: #ccc;
+      margin-top: 15px;
+      opacity: 0;
+      animation: fadeInUp 2.5s ease forwards;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 950px;
+      margin: 80px auto;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0, 255, 255, 0.1);
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInSection 2s ease forwards;
+    }
+
+    @keyframes fadeInSection {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    #about h2 {
+      font-size: 2.7rem;
+      background: var(--gradient);
+      background-size: 600% 600%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 6s ease infinite;
+      margin-bottom: 25px;
+    }
+
+    #about p {
+      max-width: 750px;
+      margin: auto;
+      font-size: 1.3rem;
+      line-height: 2;
+      color: #ccc;
+    }
+
+    #about p strong {
+      color: #fff;
+    }
+
+    #skills h2 {
+      font-size: 2.5rem;
+      background: var(--gradient);
+      background-size: 600% 600%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 6s ease infinite;
+      margin-bottom: 25px;
+    }
+
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      padding: 12px 25px;
+      border-radius: 25px;
+      color: #fff;
+      font-weight: 500;
+      font-size: 1.1rem;
+      transition: 0.3s;
+      box-shadow: 0 0 10px rgba(255, 0, 255, 0.2);
+    }
+
+    .skill:hover {
+      background: var(--gradient);
+      background-size: 600% 600%;
+      animation: gradientMove 3s ease infinite;
+      color: #000;
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+    }
+
+    #socials h2 {
+      font-size: 2.5rem;
+      background: var(--gradient);
+      background-size: 600% 600%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientMove 6s ease infinite;
+      margin-bottom: 25px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .socials a {
+      color: #fff;
+      font-size: 2.5rem;
+      transition: 0.3s ease;
+      text-shadow: 0 0 15px rgba(255, 0, 255, 0.6);
+    }
+
+    .socials a:hover {
+      color: #00ffff;
+      transform: scale(1.3);
+      text-shadow: 0 0 25px rgba(0, 255, 255, 1);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #050505;
+      color: #666;
+      margin-top: 60px;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Intro Section -->
+  <div id="intro">
+    <h1>MHMD ESAM</h1>
+    <p>No limits. No fears.</p>
+  </div>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>Get to Know Me</h2>
+    <p>
+      Yo! I’m <strong>MHMD ESAM</strong>, born in <strong>Cairo</strong> in 2009 🏙️.  
+      I’ve always been madly in love with <strong>sports</strong> 🏆 and I used to be a passionate <strong>football player</strong> ⚽ until an injury hit me 💥.  
+      Now I’m leveling up in the <strong>gym</strong> 💪, working online 💻, and pushing myself to the max every single day 🚀.  
+      Beyond fitness, I’m obsessed with <strong>photography</strong> 📸, and I’m an <strong>artist</strong> 🎨 diving deep into <strong>Surrealism</strong> 🌀 — I create visions where reality meets dreams.  
+      I’m also expanding into <strong>digital marketing</strong>, <strong>content creation</strong>, and building my personal empire 🌐.  
+      This is just the start. Watch me dominate. 🔥
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>What I Do</h2>
+    <div class="skills">
+      <span class="skill">Football</span>
+      <span class="skill">Gym</span>
+      <span class="skill">Photography</span>
+      <span class="skill">Surrealism Drawing</span>
+      <span class="skill">Online Business</span>
+      <span class="skill">Content Creation</span>
+      <span class="skill">Digital Marketing</span>
+    </div>
+  </section>
+
+  <!-- Socials Section -->
+  <section id="socials">
+    <h2>Let's Connect</h2>
+    <div class="socials">
+      <a href="https://www.facebook.com/share/15CYvT7bauG/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://wa.me/01127299432" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.instagram.com/__oas__99_?igsh=MXFtZGF5YTYzM3diMA%3D%3D&utm_source=qr" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://t.snapchat.com/yvtDItQV" target="_blank"><i class="fab fa-snapchat"></i></a>
+      <a href="https://www.tiktok.com/@oas.as4" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 MHMD ESAM. All Rights Reserved.
+  </footer>
+</body>
+</html>
+
